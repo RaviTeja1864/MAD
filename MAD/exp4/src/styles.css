@@ -1,0 +1,22 @@
+.app {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.parent {
+  background-color: #e0f7fa;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.child {
+  background-color: #b2ebf2;
+  padding: 15px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
